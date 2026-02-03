@@ -1,0 +1,15 @@
+1. Value of argv: 0x7fffffffdaa8 
+
+2. What argv points to: argv[0] = "./wc_debug"
+
+3. Address of main function: 0x555555555209
+
+4. info stack output: Shows main() is the only function on the stack at line 10 of wc.c
+
+5. info frame output: Shows current stack frame details including saved registers and local variables
+
+6. info registers observations: 
+   - rdi holds argc 2
+   - rsi holds argv address
+   - rip points to current instruction
+   - rsp/rbp manage the stack

@@ -1,0 +1,13 @@
+1. The binary uses the ELF file format,
+   specifically elf64-x86-64 for 64-bit x86 architecture.
+
+2. Section names include: .text, .data, .bss, .rodata, .comment,
+   .note.gnu.property, .note.gnu.build-id, .note.ABI-tag.
+
+3. The main function is located in the .text section at address
+ 0000000000001209 
+
+4. There are no explicit stack or heap segments in the binary file.
+   The stack is created by the operating system when the program runs,
+   and the heap is allocated dynamically during execution via malloc().
+   These are runtime memory areas, not part of the compiled binary.
